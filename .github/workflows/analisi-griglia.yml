@@ -1,0 +1,27 @@
+
+name: Analisi griglia WW3
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  analisi:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configurazione Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installazione librerie
+        run: pip install numpy pandas xarray netCDF4 requests scipy
+
+      - name: Analisi nodi marini
+        run: python analisi-griglia.py
