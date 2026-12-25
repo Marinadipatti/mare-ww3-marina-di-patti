@@ -3,450 +3,450 @@
   "modello": "WW3 MEDITA",
   "licenza": "CC BY 4.0",
   "localita": "Marina di Patti",
-  "ciclo": "2026122400",
-  "aggiornamento": "2026-12-24T13:31:35.616098+00:00",
+  "ciclo": "2026122500",
+  "aggiornamento": "2026-12-25T10:10:56.016800+00:00",
   "nodo": 213838,
   "latitudine": 38.15775680541992,
   "longitudine": 14.969147682189941,
   "distanza_km": 0.454,
   "previsioni": [
     {
-      "ora": "2026-12-24T01:00:00+01:00",
-      "altezza": 0.544,
-      "direzione": 13.5,
-      "periodo": 3.56
-    },
-    {
-      "ora": "2026-12-24T02:00:00+01:00",
-      "altezza": 0.55,
-      "direzione": 14.0,
-      "periodo": 3.64
-    },
-    {
-      "ora": "2026-12-24T03:00:00+01:00",
-      "altezza": 0.558,
-      "direzione": 14.4,
-      "periodo": 3.63
-    },
-    {
-      "ora": "2026-12-24T04:00:00+01:00",
-      "altezza": 0.58,
-      "direzione": 14.3,
-      "periodo": 3.55
-    },
-    {
-      "ora": "2026-12-24T05:00:00+01:00",
-      "altezza": 0.594,
-      "direzione": 14.1,
-      "periodo": 3.56
-    },
-    {
-      "ora": "2026-12-24T06:00:00+01:00",
-      "altezza": 0.609,
-      "direzione": 12.9,
-      "periodo": 3.52
-    },
-    {
-      "ora": "2026-12-24T07:00:00+01:00",
-      "altezza": 0.632,
-      "direzione": 12.2,
-      "periodo": 3.55
-    },
-    {
-      "ora": "2026-12-24T08:00:00+01:00",
-      "altezza": 0.652,
-      "direzione": 11.5,
-      "periodo": 3.58
-    },
-    {
-      "ora": "2026-12-24T09:00:00+01:00",
-      "altezza": 0.654,
-      "direzione": 11.1,
-      "periodo": 3.58
-    },
-    {
-      "ora": "2026-12-24T10:00:00+01:00",
-      "altezza": 0.632,
-      "direzione": 11.4,
-      "periodo": 3.64
-    },
-    {
-      "ora": "2026-12-24T11:00:00+01:00",
-      "altezza": 0.607,
-      "direzione": 11.1,
-      "periodo": 3.64
-    },
-    {
-      "ora": "2026-12-24T12:00:00+01:00",
-      "altezza": 0.599,
-      "direzione": 7.2,
-      "periodo": 3.49
-    },
-    {
-      "ora": "2026-12-24T13:00:00+01:00",
-      "altezza": 0.618,
-      "direzione": 1.1,
-      "periodo": 3.39
-    },
-    {
-      "ora": "2026-12-24T14:00:00+01:00",
-      "altezza": 0.642,
-      "direzione": 356.5,
-      "periodo": 3.43
-    },
-    {
-      "ora": "2026-12-24T15:00:00+01:00",
-      "altezza": 0.659,
-      "direzione": 354.0,
-      "periodo": 3.5
-    },
-    {
-      "ora": "2026-12-24T16:00:00+01:00",
-      "altezza": 0.663,
-      "direzione": 352.6,
-      "periodo": 3.52
-    },
-    {
-      "ora": "2026-12-24T17:00:00+01:00",
-      "altezza": 0.729,
-      "direzione": 348.2,
-      "periodo": 3.44
-    },
-    {
-      "ora": "2026-12-24T18:00:00+01:00",
-      "altezza": 0.77,
-      "direzione": 347.7,
-      "periodo": 3.61
-    },
-    {
-      "ora": "2026-12-24T19:00:00+01:00",
-      "altezza": 0.751,
-      "direzione": 349.0,
-      "periodo": 3.69
-    },
-    {
-      "ora": "2026-12-24T20:00:00+01:00",
-      "altezza": 0.717,
-      "direzione": 350.4,
-      "periodo": 3.75
-    },
-    {
-      "ora": "2026-12-24T21:00:00+01:00",
-      "altezza": 0.683,
-      "direzione": 351.6,
-      "periodo": 3.76
-    },
-    {
-      "ora": "2026-12-24T22:00:00+01:00",
-      "altezza": 0.671,
-      "direzione": 351.4,
-      "periodo": 3.65
-    },
-    {
-      "ora": "2026-12-24T23:00:00+01:00",
-      "altezza": 0.695,
-      "direzione": 349.8,
-      "periodo": 3.54
-    },
-    {
-      "ora": "2026-12-25T00:00:00+01:00",
-      "altezza": 0.727,
-      "direzione": 348.6,
-      "periodo": 3.57
-    },
-    {
       "ora": "2026-12-25T01:00:00+01:00",
-      "altezza": 0.768,
-      "direzione": 347.8,
-      "periodo": 3.67
+      "altezza": 0.709,
+      "direzione": 349.5,
+      "periodo": 3.65
     },
     {
       "ora": "2026-12-25T02:00:00+01:00",
-      "altezza": 0.791,
-      "direzione": 347.5,
-      "periodo": 3.67
-    },
-    {
-      "ora": "2026-12-25T03:00:00+01:00",
-      "altezza": 0.766,
-      "direzione": 349.0,
-      "periodo": 3.73
-    },
-    {
-      "ora": "2026-12-25T04:00:00+01:00",
-      "altezza": 0.731,
-      "direzione": 349.8,
-      "periodo": 3.75
-    },
-    {
-      "ora": "2026-12-25T05:00:00+01:00",
-      "altezza": 0.714,
-      "direzione": 348.8,
-      "periodo": 3.67
-    },
-    {
-      "ora": "2026-12-25T06:00:00+01:00",
-      "altezza": 0.698,
-      "direzione": 347.8,
+      "altezza": 0.704,
+      "direzione": 349.7,
       "periodo": 3.66
     },
     {
+      "ora": "2026-12-25T03:00:00+01:00",
+      "altezza": 0.688,
+      "direzione": 350.3,
+      "periodo": 3.68
+    },
+    {
+      "ora": "2026-12-25T04:00:00+01:00",
+      "altezza": 0.659,
+      "direzione": 350.3,
+      "periodo": 3.69
+    },
+    {
+      "ora": "2026-12-25T05:00:00+01:00",
+      "altezza": 0.648,
+      "direzione": 348.1,
+      "periodo": 3.59
+    },
+    {
+      "ora": "2026-12-25T06:00:00+01:00",
+      "altezza": 0.641,
+      "direzione": 346.6,
+      "periodo": 3.61
+    },
+    {
       "ora": "2026-12-25T07:00:00+01:00",
-      "altezza": 0.674,
-      "direzione": 346.7,
-      "periodo": 3.7
+      "altezza": 0.637,
+      "direzione": 345.3,
+      "periodo": 3.63
     },
     {
       "ora": "2026-12-25T08:00:00+01:00",
-      "altezza": 0.647,
-      "direzione": 345.8,
-      "periodo": 3.73
+      "altezza": 0.618,
+      "direzione": 345.0,
+      "periodo": 3.67
     },
     {
       "ora": "2026-12-25T09:00:00+01:00",
-      "altezza": 0.628,
-      "direzione": 344.6,
-      "periodo": 3.65
+      "altezza": 0.608,
+      "direzione": 344.1,
+      "periodo": 3.6
     },
     {
       "ora": "2026-12-25T10:00:00+01:00",
-      "altezza": 0.631,
-      "direzione": 341.9,
-      "periodo": 3.42
+      "altezza": 0.601,
+      "direzione": 342.9,
+      "periodo": 3.52
     },
     {
       "ora": "2026-12-25T11:00:00+01:00",
-      "altezza": 0.629,
-      "direzione": 339.8,
-      "periodo": 3.34
+      "altezza": 0.596,
+      "direzione": 340.9,
+      "periodo": 3.43
     },
     {
       "ora": "2026-12-25T12:00:00+01:00",
-      "altezza": 0.617,
-      "direzione": 338.9,
+      "altezza": 0.604,
+      "direzione": 338.1,
       "periodo": 3.34
     },
     {
       "ora": "2026-12-25T13:00:00+01:00",
-      "altezza": 0.591,
-      "direzione": 338.6,
-      "periodo": 3.35
+      "altezza": 0.593,
+      "direzione": 336.5,
+      "periodo": 3.41
     },
     {
       "ora": "2026-12-25T14:00:00+01:00",
-      "altezza": 0.572,
-      "direzione": 338.8,
-      "periodo": 3.39
-    },
-    {
-      "ora": "2026-12-25T15:00:00+01:00",
-      "altezza": 0.564,
-      "direzione": 339.2,
-      "periodo": 3.43
-    },
-    {
-      "ora": "2026-12-25T16:00:00+01:00",
-      "altezza": 0.574,
-      "direzione": 341.4,
-      "periodo": 3.38
-    },
-    {
-      "ora": "2026-12-25T17:00:00+01:00",
-      "altezza": 0.591,
-      "direzione": 347.1,
-      "periodo": 3.39
-    },
-    {
-      "ora": "2026-12-25T18:00:00+01:00",
-      "altezza": 0.577,
-      "direzione": 349.4,
+      "altezza": 0.588,
+      "direzione": 335.5,
       "periodo": 3.46
     },
     {
+      "ora": "2026-12-25T15:00:00+01:00",
+      "altezza": 0.605,
+      "direzione": 334.8,
+      "periodo": 3.49
+    },
+    {
+      "ora": "2026-12-25T16:00:00+01:00",
+      "altezza": 0.615,
+      "direzione": 336.0,
+      "periodo": 3.55
+    },
+    {
+      "ora": "2026-12-25T17:00:00+01:00",
+      "altezza": 0.587,
+      "direzione": 338.4,
+      "periodo": 3.69
+    },
+    {
+      "ora": "2026-12-25T18:00:00+01:00",
+      "altezza": 0.594,
+      "direzione": 343.3,
+      "periodo": 3.54
+    },
+    {
       "ora": "2026-12-25T19:00:00+01:00",
-      "altezza": 0.536,
-      "direzione": 347.8,
-      "periodo": 3.6
+      "altezza": 0.638,
+      "direzione": 352.7,
+      "periodo": 3.49
     },
     {
       "ora": "2026-12-25T20:00:00+01:00",
-      "altezza": 0.504,
-      "direzione": 346.2,
-      "periodo": 3.73
+      "altezza": 0.637,
+      "direzione": 356.5,
+      "periodo": 3.58
     },
     {
       "ora": "2026-12-25T21:00:00+01:00",
-      "altezza": 0.493,
-      "direzione": 346.0,
-      "periodo": 3.71
+      "altezza": 0.627,
+      "direzione": 356.8,
+      "periodo": 3.57
     },
     {
       "ora": "2026-12-25T22:00:00+01:00",
-      "altezza": 0.655,
-      "direzione": 351.2,
-      "periodo": 3.22
+      "altezza": 0.727,
+      "direzione": 353.8,
+      "periodo": 3.33
     },
     {
       "ora": "2026-12-25T23:00:00+01:00",
-      "altezza": 0.829,
-      "direzione": 357.0,
-      "periodo": 3.44
+      "altezza": 0.907,
+      "direzione": 349.9,
+      "periodo": 3.5
     },
     {
       "ora": "2026-12-26T00:00:00+01:00",
-      "altezza": 1.018,
-      "direzione": 357.8,
-      "periodo": 3.64
+      "altezza": 1.071,
+      "direzione": 349.8,
+      "periodo": 3.77
     },
     {
       "ora": "2026-12-26T01:00:00+01:00",
-      "altezza": 1.143,
-      "direzione": 1.9,
-      "periodo": 3.99
+      "altezza": 1.232,
+      "direzione": 350.9,
+      "periodo": 4.01
     },
     {
       "ora": "2026-12-26T02:00:00+01:00",
-      "altezza": 1.235,
-      "direzione": 4.3,
-      "periodo": 4.22
+      "altezza": 1.386,
+      "direzione": 351.8,
+      "periodo": 4.3
     },
     {
       "ora": "2026-12-26T03:00:00+01:00",
-      "altezza": 1.34,
-      "direzione": 5.9,
-      "periodo": 4.35
-    },
-    {
-      "ora": "2026-12-26T04:00:00+01:00",
-      "altezza": 1.392,
-      "direzione": 6.5,
-      "periodo": 4.47
-    },
-    {
-      "ora": "2026-12-26T05:00:00+01:00",
-      "altezza": 1.422,
-      "direzione": 7.1,
+      "altezza": 1.454,
+      "direzione": 352.8,
       "periodo": 4.53
     },
     {
-      "ora": "2026-12-26T06:00:00+01:00",
-      "altezza": 1.447,
-      "direzione": 7.9,
-      "periodo": 4.55
-    },
-    {
-      "ora": "2026-12-26T07:00:00+01:00",
-      "altezza": 1.445,
-      "direzione": 7.2,
+      "ora": "2026-12-26T04:00:00+01:00",
+      "altezza": 1.49,
+      "direzione": 356.6,
       "periodo": 4.62
     },
     {
-      "ora": "2026-12-26T08:00:00+01:00",
-      "altezza": 1.463,
-      "direzione": 6.8,
-      "periodo": 4.64
-    },
-    {
-      "ora": "2026-12-26T09:00:00+01:00",
-      "altezza": 1.491,
-      "direzione": 7.4,
+      "ora": "2026-12-26T05:00:00+01:00",
+      "altezza": 1.529,
+      "direzione": 360.0,
       "periodo": 4.66
     },
     {
-      "ora": "2026-12-26T10:00:00+01:00",
-      "altezza": 1.456,
-      "direzione": 7.4,
+      "ora": "2026-12-26T06:00:00+01:00",
+      "altezza": 1.553,
+      "direzione": 3.1,
+      "periodo": 4.68
+    },
+    {
+      "ora": "2026-12-26T07:00:00+01:00",
+      "altezza": 1.538,
+      "direzione": 5.8,
+      "periodo": 4.75
+    },
+    {
+      "ora": "2026-12-26T08:00:00+01:00",
+      "altezza": 1.516,
+      "direzione": 6.3,
       "periodo": 4.76
     },
     {
-      "ora": "2026-12-26T11:00:00+01:00",
-      "altezza": 1.416,
-      "direzione": 6.8,
+      "ora": "2026-12-26T09:00:00+01:00",
+      "altezza": 1.485,
+      "direzione": 5.6,
+      "periodo": 4.75
+    },
+    {
+      "ora": "2026-12-26T10:00:00+01:00",
+      "altezza": 1.439,
+      "direzione": 6.4,
       "periodo": 4.81
     },
     {
+      "ora": "2026-12-26T11:00:00+01:00",
+      "altezza": 1.388,
+      "direzione": 6.9,
+      "periodo": 4.88
+    },
+    {
       "ora": "2026-12-26T12:00:00+01:00",
-      "altezza": 1.396,
-      "direzione": 6.7,
-      "periodo": 4.85
+      "altezza": 1.386,
+      "direzione": 7.9,
+      "periodo": 4.94
     },
     {
       "ora": "2026-12-26T13:00:00+01:00",
-      "altezza": 1.378,
-      "direzione": 7.4,
-      "periodo": 4.93
+      "altezza": 1.386,
+      "direzione": 8.1,
+      "periodo": 5.0
     },
     {
       "ora": "2026-12-26T14:00:00+01:00",
-      "altezza": 1.356,
-      "direzione": 8.2,
-      "periodo": 4.99
+      "altezza": 1.352,
+      "direzione": 7.7,
+      "periodo": 5.03
     },
     {
       "ora": "2026-12-26T15:00:00+01:00",
-      "altezza": 1.34,
-      "direzione": 9.4,
-      "periodo": 4.97
+      "altezza": 1.295,
+      "direzione": 7.3,
+      "periodo": 5.04
     },
     {
       "ora": "2026-12-26T16:00:00+01:00",
-      "altezza": 1.293,
-      "direzione": 9.8,
-      "periodo": 4.97
+      "altezza": 1.235,
+      "direzione": 7.1,
+      "periodo": 5.03
     },
     {
       "ora": "2026-12-26T17:00:00+01:00",
-      "altezza": 1.22,
-      "direzione": 9.4,
-      "periodo": 4.95
+      "altezza": 1.176,
+      "direzione": 6.9,
+      "periodo": 4.98
     },
     {
       "ora": "2026-12-26T18:00:00+01:00",
-      "altezza": 1.142,
-      "direzione": 8.7,
+      "altezza": 1.117,
+      "direzione": 6.5,
       "periodo": 4.9
     },
     {
       "ora": "2026-12-26T19:00:00+01:00",
-      "altezza": 1.061,
-      "direzione": 7.9,
-      "periodo": 4.84
+      "altezza": 1.057,
+      "direzione": 6.3,
+      "periodo": 4.81
     },
     {
       "ora": "2026-12-26T20:00:00+01:00",
-      "altezza": 0.988,
-      "direzione": 6.9,
+      "altezza": 0.998,
+      "direzione": 6.4,
       "periodo": 4.75
     },
     {
       "ora": "2026-12-26T21:00:00+01:00",
-      "altezza": 0.929,
-      "direzione": 5.4,
-      "periodo": 4.63
+      "altezza": 0.941,
+      "direzione": 6.4,
+      "periodo": 4.72
     },
     {
       "ora": "2026-12-26T22:00:00+01:00",
-      "altezza": 0.874,
-      "direzione": 4.3,
-      "periodo": 4.58
+      "altezza": 0.884,
+      "direzione": 5.9,
+      "periodo": 4.69
     },
     {
       "ora": "2026-12-26T23:00:00+01:00",
-      "altezza": 0.829,
-      "direzione": 3.4,
-      "periodo": 4.57
+      "altezza": 0.831,
+      "direzione": 4.9,
+      "periodo": 4.64
     },
     {
       "ora": "2026-12-27T00:00:00+01:00",
-      "altezza": 0.797,
-      "direzione": 2.7,
-      "periodo": 4.59
+      "altezza": 0.784,
+      "direzione": 3.7,
+      "periodo": 4.6
     },
     {
       "ora": "2026-12-27T01:00:00+01:00",
-      "altezza": 0.778,
-      "direzione": 2.7,
-      "periodo": 4.61
+      "altezza": 0.745,
+      "direzione": 2.8,
+      "periodo": 4.58
+    },
+    {
+      "ora": "2026-12-27T02:00:00+01:00",
+      "altezza": 0.713,
+      "direzione": 2.0,
+      "periodo": 4.56
+    },
+    {
+      "ora": "2026-12-27T03:00:00+01:00",
+      "altezza": 0.686,
+      "direzione": 1.1,
+      "periodo": 4.55
+    },
+    {
+      "ora": "2026-12-27T04:00:00+01:00",
+      "altezza": 0.674,
+      "direzione": 358.7,
+      "periodo": 4.45
+    },
+    {
+      "ora": "2026-12-27T05:00:00+01:00",
+      "altezza": 0.698,
+      "direzione": 353.1,
+      "periodo": 4.03
+    },
+    {
+      "ora": "2026-12-27T06:00:00+01:00",
+      "altezza": 0.711,
+      "direzione": 350.3,
+      "periodo": 4.0
+    },
+    {
+      "ora": "2026-12-27T07:00:00+01:00",
+      "altezza": 0.684,
+      "direzione": 350.0,
+      "periodo": 4.01
+    },
+    {
+      "ora": "2026-12-27T08:00:00+01:00",
+      "altezza": 0.67,
+      "direzione": 348.2,
+      "periodo": 3.86
+    },
+    {
+      "ora": "2026-12-27T09:00:00+01:00",
+      "altezza": 0.643,
+      "direzione": 347.7,
+      "periodo": 3.82
+    },
+    {
+      "ora": "2026-12-27T10:00:00+01:00",
+      "altezza": 0.602,
+      "direzione": 347.7,
+      "periodo": 3.78
+    },
+    {
+      "ora": "2026-12-27T11:00:00+01:00",
+      "altezza": 0.593,
+      "direzione": 345.8,
+      "periodo": 3.64
+    },
+    {
+      "ora": "2026-12-27T12:00:00+01:00",
+      "altezza": 0.581,
+      "direzione": 344.2,
+      "periodo": 3.53
+    },
+    {
+      "ora": "2026-12-27T13:00:00+01:00",
+      "altezza": 0.545,
+      "direzione": 343.7,
+      "periodo": 3.55
+    },
+    {
+      "ora": "2026-12-27T14:00:00+01:00",
+      "altezza": 0.51,
+      "direzione": 342.6,
+      "periodo": 3.48
+    },
+    {
+      "ora": "2026-12-27T15:00:00+01:00",
+      "altezza": 0.475,
+      "direzione": 341.3,
+      "periodo": 3.48
+    },
+    {
+      "ora": "2026-12-27T16:00:00+01:00",
+      "altezza": 0.449,
+      "direzione": 339.1,
+      "periodo": 3.46
+    },
+    {
+      "ora": "2026-12-27T17:00:00+01:00",
+      "altezza": 0.428,
+      "direzione": 337.5,
+      "periodo": 3.63
+    },
+    {
+      "ora": "2026-12-27T18:00:00+01:00",
+      "altezza": 0.398,
+      "direzione": 336.5,
+      "periodo": 3.67
+    },
+    {
+      "ora": "2026-12-27T19:00:00+01:00",
+      "altezza": 0.366,
+      "direzione": 335.9,
+      "periodo": 3.66
+    },
+    {
+      "ora": "2026-12-27T20:00:00+01:00",
+      "altezza": 0.34,
+      "direzione": 335.4,
+      "periodo": 3.6
+    },
+    {
+      "ora": "2026-12-27T21:00:00+01:00",
+      "altezza": 0.317,
+      "direzione": 335.0,
+      "periodo": 3.54
+    },
+    {
+      "ora": "2026-12-27T22:00:00+01:00",
+      "altezza": 0.296,
+      "direzione": 334.4,
+      "periodo": 3.5
+    },
+    {
+      "ora": "2026-12-27T23:00:00+01:00",
+      "altezza": 0.278,
+      "direzione": 333.8,
+      "periodo": 3.49
+    },
+    {
+      "ora": "2026-12-28T00:00:00+01:00",
+      "altezza": 0.261,
+      "direzione": 333.1,
+      "periodo": 3.5
+    },
+    {
+      "ora": "2026-12-28T01:00:00+01:00",
+      "altezza": 0.247,
+      "direzione": 332.3,
+      "periodo": 3.52
     }
   ]
 }
